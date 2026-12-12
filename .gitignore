@@ -1,0 +1,14 @@
+# artefatos de compilação dos laboratórios
+*.o
+*.ko
+*.mod
+*.mod.c
+modules.order
+Module.symvers
+.build/
+dist/
+__pycache__/
+*.pyc
+.env
+inventory.txt
+.vagrant/

@@ -1,0 +1,10 @@
+{
+  "kind": "build",
+  "name": "build-server",
+  "label": "build-server",
+  "compiler": "gcc",
+  "flags": ["-O0"],
+  "src": ["vuln.c"],
+  "out": "build/vuln",
+  "comment": "vuln.c precisa rodar no host do leitor; compile com as flags do lab."
+}
